@@ -1,0 +1,11 @@
+# requirements.txt
+fastapi
+uvicorn
+langgraph
+langchain-core
+cohere
+qdrant-client
+python-dotenv
+pydantic
+qdrant-client[fastembed]
+groq
